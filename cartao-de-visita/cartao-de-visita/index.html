@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cartão de Visita</title>
     <style>
+      p {
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+            ;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -13,14 +20,14 @@
     </style>
 </head>
 <body>
-    <header style="background-color: #355694; padding: 20px; text-align: center;">
+    <header style="background-color: #355694; padding: 20px; text-align: center; width: 100%;">
             <img src="imagem/perfil.jpg" alt="Logo" style="width: 200px; height: auto; border-radius: 50%;">
             <h1 style="color: #ffffff;  font-size: 40px;">Yago Tsuki</h1>
             <p style="color: #ffffff; font-size: 18px;">Desenvolvedor front-end em formação. Busco oportunidades para crescer e aprender.</p>
     </header>
 
     <main style="padding: 60px;">
-<h2 style="text-align: center; padding: 20px;">O que eu já sei fazer até agora?</h2>
+<h2 style="text-align: center; padding: 20px; width: 100%;">O que eu já sei fazer até agora?</h2>
 
 <div style="display: flex; justify-content: center; gap: 70px; margin-top: 30px; padding: 0 50px;font-family: Arial, sans-serif;">
 
@@ -54,9 +61,33 @@
 
 
 
-    <footer style="background-color: #355694b6; padding: 20px; text-align: left; color: #ffffff;">
-        <img src="imagem/setup_laranja.jpg" alt="fotoqualquer" style="width: 500px; margin-right: 20px;">
+    <footer style="background-color: #355694; padding: 20px; text-align: left; color: #ffffff; width: 100%;" >
+        <div class="footer-content" style="display: flex; align-items: center;">
+          
+          <div><img src="imagem/setup_laranja.jpg" alt="fotoqualquer" style="width: 500px; margin-right: 20px;">
+          </div>
+           
+          <div style="max-width: 700px; margin-left: 20px;">
+            <h1>Sobre mim</h1>
+                <p>Sou estudante de Desenvolvimento Web e estou construindo minha jornada na área de tecnologia, com foco no desenvolvimento Front-End.</p>
 
-    </footer>
+                <p>Atualmente, tenho conhecimentos em HTML5, CSS3 e Bootstrap, ferramentas que utilizo para estruturar páginas, desenvolver layouts responsivos e criar interfaces modernas e organizadas.</p>
+
+                <p>Gosto de aprender coisas novas, explorar possibilidades e transformar ideias em projetos. Acredito que cada novo desafio é uma oportunidade de aprimorar minhas habilidades e evoluir como desenvolvedor.</p>
+
+                
+          </div>
+        </div>
+      </footer>
+
+      <div class="card" style="width: 100%; text-align: center; margin: 50px auto; border: 1px solid #ccc; border-radius: 5px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 20px;">
+  <div class="card-body">
+    <h2 class="card-title">Vamos conversar?</h2>
+    <p class="card-text">Gostou do meu trabalho? Tem alguma ideia ou oportunidade? Me chama! Estou sempre aberto a novas conexões.</p>
+    <a href="https://wa.me/5585991626511" target="_blank" class="card-link">WhatsApp</a>
+    <a href="https://www.instagram.com/yagolua/" target="_blank" class="card-link">Instagram</a>
+    <a href="https://www.linkedin.com/in/yagomacedo/" target="_blank" class="card-link">LinkedIn</a>
+    <a href="https://github.com/yagotsuki" target="_blank" class="card-link">GitHub</a>
+  </div> 
 </body>
 </html>
